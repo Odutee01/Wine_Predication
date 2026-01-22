@@ -25,4 +25,4 @@
    [Your Deployed URL Here - e.g., https://wine-cultivar-prediction.streamlit.app]
 
 10. GITHUB REPOSITORY LINK:
-    https://github.com/Michelle-isiuwe/wine_cultivar-assignment-
+   https://github.com/Odutee01/Wine_Predication
