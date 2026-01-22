@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Wine Origin Prediction</title></head>
+<body>
+<h2>Wine Origin Prediction</h2>
+<form action="/predict" method="post">
+<input type="number" step="any" name="alcohol" placeholder="Alcohol" required><br><br>
+<input type="number" step="any" name="color" placeholder="Color Intensity" required><br><br>
+<button type="submit">Predict</button>
+</form>
+<h3>{{ prediction }}</h3>
+</body>
+</html>

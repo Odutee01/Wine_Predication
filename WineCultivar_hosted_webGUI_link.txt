@@ -1,0 +1,28 @@
+
+
+1. NAME: 
+   Odutayo Oluwatimlehin Christopher
+
+2. MATRIC NUMBER: 
+   22CG031900
+
+3. MACHINE LEARNING ALGORITHM USED:
+   Random Forest Classifier (scikit-learn)
+   - Number of Trees: 100
+   - Max Depth: 15
+   - Random State: 42
+   - Features: 6 selected chemical properties
+   - Classes: 3 wine cultivars
+
+4. MODEL PERSISTENCE METHOD:
+   Joblib (.pkl format)
+   - Model file: wine_model.pkl
+   - Scaler file: scaler.pkl (joblib)
+
+
+
+9. LIVE HOSTED APPLICATION URL:
+   [Your Deployed URL Here - e.g., https://wine-cultivar-prediction.streamlit.app]
+
+10. GITHUB REPOSITORY LINK:
+    https://github.com/Michelle-isiuwe/wine_cultivar-assignment-
